@@ -1,4 +1,4 @@
-## Python Coding Agent (Agentic AI - Using Gemeini Flash API)
+## Python Coding Agent (Agentic AI - Using Gemini Flash API)
 
 As a helpful AI coding agent, I provide the following features:
 
